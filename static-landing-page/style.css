@@ -1,0 +1,124 @@
+/* 全局与重置 */
+:root {
+    --primary-color: #007bff;
+    --dark-color: #333;
+    --light-color: #f4f4f4;
+    --container-width: 960px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    color: var(--dark-color);
+}
+
+.container {
+    max-width: var(--container-width);
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* 头部 */
+.header {
+    background: var(--light-color);
+    padding: 1rem 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 1.5rem;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.main-nav ul {
+    display: flex;
+    list-style: none;
+    padding: 0;
+}
+
+.main-nav a {
+    padding: 0 15px;
+    text-decoration: none;
+    color: var(--dark-color);
+    font-weight: bold;
+}
+
+/* Hero 区域 */
+.hero {
+    background: var(--primary-color);
+    color: #fff;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 10px 20px;
+    background: #fff;
+    color: var(--primary-color);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* 特性区域 */
+.features { padding: 2rem 0; }
+.features h2 { text-align: center; margin-bottom: 2rem; }
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.feature-item {
+    background: var(--light-color);
+    padding: 1.5rem;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* FAQ 区域 */
+.faq { padding: 2rem 0; }
+.faq h2 { text-align: center; margin-bottom: 2rem; }
+details {
+    background: var(--light-color);
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-radius: 5px;
+}
+summary { cursor: pointer; font-weight: bold; }
+
+/* 底部 */
+.footer {
+    background: var(--dark-color);
+    color: #fff;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* 响应式：手机端 */
+@media (max-width: 768px) {
+    .header .container {
+        flex-direction: column;
+    }
+    .main-nav {
+        margin-top: 1rem;
+    }
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
